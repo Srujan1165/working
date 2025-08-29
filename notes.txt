@@ -1,0 +1,4 @@
+Bhai padh le thoda
+Git working
+Docker Done
+AWS Done
